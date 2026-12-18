@@ -1479,7 +1479,8 @@ body.image-viewer-open {
 
   .brand-name {
     max-width: none;
-    font-size: 0.82rem;
+    flex: 0 0 auto;
+    font-size: clamp(0.82rem, 4.2vw, 0.95rem);
   }
 
   .menu-toggle {
@@ -1657,7 +1658,8 @@ body.image-viewer-open {
 
   .brand-name {
     max-width: none;
-    font-size: 0.7rem;
+    flex: 0 0 auto;
+    font-size: clamp(0.75rem, 4.2vw, 0.88rem);
   }
 
   .menu-toggle {
